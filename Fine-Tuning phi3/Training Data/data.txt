@@ -1,0 +1,5 @@
+{"instruction": "What is Death Stranding?", "input": "", "output": "Death Stranding is a series of strand action games created and written by Hideo Kojima and developed by Kojima Productions."}
+{"instruction": "Who developed Death Stranding?", "input": "", "output": "Death Stranding was developed by Kojima Productions, the studio founded by Hideo Kojima."}
+{"instruction": "What do players do in Death Stranding?", "input": "", "output": "Players control a porter who makes deliveries across the continent to reconnect isolated cities and prevent the Last Stranding, a cataclysmic event threatening humanity."}
+{"instruction": "What is the Social Strand System?", "input": "", "output": "The Social Strand System is Death Stranding’s unique online feature that allows players to indirectly interact and collaborate by sharing structures, paths, and resources to support one another."}
+{"instruction": "What themes does Death Stranding explore?", "input": "", "output": "Death Stranding explores deep themes such as politics, science, human connection, cultural and religious symbolism, and the philosophical meaning of life and death."}
